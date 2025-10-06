@@ -1,6 +1,9 @@
 def add(a, b):
     return a + b
-
+def power(a, b):
+	return a ** b
+def square_root(a):
+	return a ** 0.5
 def subtract(a, b):
     return a - b
 def multiply(a, b):
@@ -9,8 +12,9 @@ def divide(a, b):
     if b != 0:
         return a / b
     else:
-        return "Ошибка: деление на ноль"
-# Основная программа
-print("Простой калькулятор")
-print("Доступные операции: +, -, *, /")
+        return "╨Ф╨╡╨╗╨╡╨╜╨╕╨╡ ╨╜╨░ ╨╜╨╛╨╗╤М - ╨╜╨╡╤В!!!!"
+
+print("╨г╨╗╤Г╤З╤И╨╡╨╜╨╜╤Л╨╣ ╨║╨░╨╗╤М╨║")
+print("╨Ф╨╛╤Б╤В╤Г╨┐╨╜╤Л╨╡ ╨╛╨┐╨╡╤А╨░╤Ж╨╕╨╕: +, -, *, /")
+bash
 
